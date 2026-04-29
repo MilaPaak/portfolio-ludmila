@@ -35,19 +35,20 @@ export default function Home() {
   ];
 
   const projects = [
-    {
-      title: "Bewerbungs-Webseite",
-      text: "Persönliche Website zur Präsentation meines Profils, meiner Erfahrung und meiner Fähigkeiten mit Next.js und Tailwind CSS.",
-    },
-    {
-      title: "Frontend-Projekte im ASP.NET Umfeld",
-      text: "Entwicklung und Anpassung moderner Weboberflächen mit Fokus auf Benutzerfreundlichkeit, responsive Design und saubere Struktur.",
-    },
-    {
-      title: "UI / UX & Webdesign",
-      text: "Konzeption und Gestaltung ansprechender Benutzeroberflächen mit technischem Verständnis und starkem Designfokus.",
-    },
-  ];
+  {
+    title: "E-Commerce & Kundenprojekte",
+    text: "Mitwirkung an der Umsetzung zahlreicher E-Commerce- und Webprojekte für verschiedene Kunden. Fokus auf Frontend-Entwicklung, UI/UX Optimierung, responsive Design und technische Integration im ASP.NET Umfeld.",
+    link: "https://www.lms-sport.de/referenzen/"
+  },
+  {
+    title: "Frontend-Projekte im ASP.NET Umfeld",
+    text: "Entwicklung und Anpassung moderner Weboberflächen mit ASP.NET, Razor Pages, JavaScript und SCSS. Umsetzung dynamischer Komponenten und Optimierung der Benutzerfreundlichkeit.",
+  },
+  {
+    title: "UI / UX & Webdesign",
+    text: "Konzeption und Gestaltung benutzerfreundlicher Interfaces mit Fokus auf Struktur, visuelle Qualität und optimale User Experience – von der Idee bis zur Umsetzung.",
+  },
+];
 
   const experience = [
     {
@@ -264,6 +265,15 @@ export default function Home() {
             >
               <h3 className="font-heading text-xl">{project.title}</h3>
               <p className="mt-4 leading-7 text-slate-300">{project.text}</p>
+              {project.link && (
+                <a
+                  href={project.link}
+                  target="_blank"
+                  className="mt-4 inline-block text-indigo-400 hover:underline"
+                >
+                  Referenzen ansehen →
+                </a>
+              )}
             </article>
           ))}
         </div>
